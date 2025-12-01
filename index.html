@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookshelf App</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+
+  </head>
+  <body>
+    <header>
+      <h1>Bookshelf App</h1>
+    </header>
+    <main>
+      <div class="container">
+        <section class="pengisianForm">
+          <h2> 📚Tambah Buku Baru</h2>
+          <form id="bookForm" data-testid="bookForm">
+            <div class="dataBuku">
+              <label id="titleLbl"  for="bookFormTitle">Judul</label>
+              <input id="titleForm" type="text" name="Judul" data-testid="bookFormTitleInput" />
+              <div id="titleError" class="error-message">kolom ini harus diisi</div>
+            </div>
+            <div class="dataBuku">
+              <label  id="authorLbl" for="bookFormAuthor">Penulis</label>
+              <input  id="authorForm" type="text" name="Penulis" data-testid="bookFormAuthorInput"  />
+              <div id="authorError" class="error-message">
+                kolom ini harus diisi.
+              </div>
+            </div>
+            <div class="dataBuku">
+              <label id="dateLbl" for="bookFormYear">Tahun</label>
+              <input id="dateForm" type="date" name="Tahun"  data-testid="bookFormYearInput" />
+              <div id="dateError" class="error-message">kolom ini harus diisi.</div>
+            </div>
+            <div class="dataBuku">
+              <div class="isComplete"> 
+                <label class="labelButton" for="bookFormIsComplete">Selesai dibaca</label>
+                <input id="bookFormIsComplete" type="checkbox" data-testid="bookFormIsCompleteCheckbox"/>
+              </div>
+            </div>
+            <div>
+                <button id="submitBtn" type="submit" data-testid="bookFormSubmitButton">Tambahkan </button>
+            </div>
+          </form>
+
+        </section>
+
+        <section class = "searchBook">
+          <h2>🔎Cari Buku</h2>
+          <form id="searchBook" data-testid="searchBookForm">
+            <label for="searchBookTitle">Judul</label>
+            <input id="searchBookTitle" type="text" data-testid="searchBookFormTitleInput" />
+            <button id="searchSubmit" type="submit" data-testid="searchBookFormSubmitButton">
+              Cari
+            </button>
+          </form>
+        </section>
+        
+        <div class="displayBookList">
+          <div class="bookHistory">
+            <section>
+              <h2>❌Belum selesai dibaca</h2>
+              <ul id="unfinishedBooks"></ul>
+              <div id="incompleteBookList" data-testid="incompleteBookList">
+              </div>
+            </section>
+
+            <section>
+              <h2>✅Selesai dibaca</h2>
+              <ul id="finishedBooks"></ul>
+              <div id="completeBookList" data-testid="completeBookList">
+              </div>
+            </section>
+          </div>
+          
+        </div>
+     
+      </div>
+      
+    </main>
+  </body>
+
+
+
+</html>

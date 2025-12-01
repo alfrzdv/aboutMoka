@@ -1,0 +1,186 @@
+* {
+box-sizing: border-box;
+}
+
+body {
+background-color: rgb(30, 30, 30);
+font-family: system-ui, Arial, sans-serif;
+max-width: 860px;
+margin: 24px auto;
+line-height: 1.4;
+padding: 0 16px;
+}
+
+h1 {
+margin-bottom: 8px;
+color: rgb(225, 225, 225);
+}
+
+h2 {
+margin-top: 28px;
+margin-bottom: 16px;
+color: rgb(225, 225, 225);
+}
+
+.container {
+display: flex;
+justify-content: space-between;
+align-items: flex-start;
+gap: 24px;
+margin: auto;
+flex-wrap: nowrap;
+}
+
+.pengisianForm {
+flex: 1;
+}
+
+.dataBuku {
+margin: 12px 0;
+}
+
+label {
+color: #e1e1e1;
+display: block;
+margin-bottom: 6px;
+}
+
+#titleForm,
+#authorForm,
+#dateForm {
+background-color: #e1e1e1;
+width: 100%;
+height: 32px;
+border-radius: 7px;
+border: none;
+padding: 0 10px;
+font-size: 14px;
+}
+
+#titleForm:focus,
+#authorForm:focus,
+#dateForm:focus {
+outline: 2px solid #4caf50;
+}
+
+.error-message {
+margin-top: 4px;
+color: rgb(255, 160, 160);
+display: none;
+font-size: 12px;
+}
+
+.isComplete {
+display: flex;
+align-items: center;
+gap: 10px;
+margin-top: 12px;
+}
+
+.labelButton {
+background-color: #f0f0f0;
+border-radius: 7px;
+color: #000;
+font-size: 15px;
+padding: 4px 10px;
+cursor: pointer;
+transition: background-color 0.3s;
+}
+
+#bookFormIsComplete {
+width: 18px;
+height: 18px;
+cursor: pointer;
+accent-color: #4caf50;
+}
+
+#bookFormIsComplete:checked + .labelButton {
+background-color: #4caf50;
+color: white;
+}
+
+#submitBtn {
+margin-top: 16px;
+padding: 8px 20px;
+border: none;
+border-radius: 7px;
+background-color: #e1e1e1;
+color: #000;
+font-size: 14px;
+cursor: pointer;
+transition: all 0.2s;
+}
+
+#submitBtn:hover {
+background-color: #d0d0d0;
+}
+
+.searchBook {
+flex: 1;
+padding-left: 24px;
+}
+
+#searchBook {
+display: flex;
+flex-direction: column;
+}
+
+#searchBookTitle {
+background-color: #e1e1e1;
+width: 100%;
+height: 32px;
+border-radius: 7px;
+border: none;
+margin-top: 6px;
+margin-bottom: 12px;
+padding: 0 10px;
+font-size: 14px;
+}
+
+#searchBookTitle:focus {
+outline: 2px solid #4caf50;
+}
+
+#searchSubmit {
+background-color: #f0f0f0;
+border-radius: 7px;
+color: #000;
+border: none;
+height: 32px;
+padding: 0 20px;
+cursor: pointer;
+transition: background-color 0.2s;
+align-self: flex-start;
+}
+
+#searchSubmit:hover {
+background-color: #d0d0d0;
+}
+
+input:invalid {
+border: 2px solid red;
+}
+
+.displayBookList {
+flex: 1;
+padding-left: 24px;
+}
+
+.bookHistory {
+display: flex;
+flex-direction: column;
+gap: 32px;
+}
+
+.bookHistory section {
+width: 100%;
+}
+
+#incompleteBookList > div,
+#completeBookList > div {
+background-color: #e1e1e1;
+margin: 8px 0;
+padding: 12px;
+border-radius: 7px;
+}
+
